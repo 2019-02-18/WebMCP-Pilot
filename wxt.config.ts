@@ -4,7 +4,7 @@ export default defineConfig({
   manifest: {
     name: 'WebMCP Pilot',
     description:
-      'Your practical website copilot: run one-click actions, extract tables/Markdown, and automate pages with on-device Chrome AI or local LLMs.',
+      'Turn any website into WebMCP AI tools: one-click extraction, recipe generation, and scheduled monitors with local AI.',
     version: '1.0.0',
     permissions: ['sidePanel', 'activeTab', 'scripting', 'storage', 'alarms', 'notifications'],
     host_permissions: ['<all_urls>'],
