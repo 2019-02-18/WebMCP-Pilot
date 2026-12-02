@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebMCP Pilot</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="appShell" class="app-shell">
+      <header class="topbar">
+        <div class="topbar-left">
+          <span id="brandMark" class="brand-mark"></span>
+          <span class="brand-name">WebMCP Pilot</span>
+          <button id="sitePillBtn" class="site-pill"></button>
+        </div>
+        <div class="topbar-actions">
+          <button id="newChatBtn" class="icon-btn"></button>
+          <button id="historyBtn" class="icon-btn"></button>
+          <button id="settingsBtn" class="icon-btn"></button>
+        </div>
+      </header>
+
+      <div id="mainView" class="main-view"></div>
+    </div>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
